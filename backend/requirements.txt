@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pdfminer.six
+spacy
+sentence-transformers
+python-multipart
+pydantic
